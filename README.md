@@ -58,16 +58,16 @@ Ground rules the agents follow: field tests are read-only unless I say otherwise
 ## Screenshots
 
 **Main window: Modbus TCP diagnosis with point list** (demo device on localhost)
-![Main window](screenshots/01-main-modbus-tcp-diagnosis.png)
+![Main window](01-main-modbus-tcp-diagnosis.png)
 
 **BACnet MS/TP passive listen: token, MAC and CRC analysis, no transmit** (demo data)
-![MS/TP passive listen](screenshots/02-mstp-passive-listen.png)
+![MS/TP passive listen](02-mstp-passive-listen.png)
 
 **Broadcast Who-Is is opt-in, with a warning and a unicast alternative**
-![Who-Is confirmation](screenshots/03-whois-broadcast-confirmation.png)
+![Who-Is confirmation](03-whois-broadcast-confirmation.png)
 
 **Write dialog: current value read first, priority array shown, explicit "Write P8 = 45.0" button** (French UI)
-![Write dialog](screenshots/04-bacnet-write-dialog-priority-array.png)
+![Write dialog](04-bacnet-write-dialog-priority-array.png)
 
 All screenshots use demo or simulated devices. No customer sites are shown.
 
